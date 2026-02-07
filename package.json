@@ -1,0 +1,17 @@
+{
+  "name": "vwo-automation-suite",
+  "version": "1.0.0",
+  "description": "Comprehensive Playwright test suite for VWO",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:smoke": "npx playwright test --grep @smoke",
+    "test:staging": "NODE_ENV=staging npx playwright test",
+    "test:prod": "NODE_ENV=production npx playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.0.0",
+    "dotenv": "^16.3.1"
+  }
+}
